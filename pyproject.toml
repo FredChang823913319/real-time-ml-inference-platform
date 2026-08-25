@@ -1,0 +1,20 @@
+[project]
+name = "real-time-ml-inference-platform"
+version = "0.1.0"
+description = "Week 1 FastAPI gateway foundation"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true
+check_untyped_defs = true
